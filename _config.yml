@@ -22,13 +22,13 @@ repository               : "erickbaldi.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "erick2.jpg" #profile-pic.png"
+  avatar           : "fotoNEW2.jpg" #profile-pic.png"
   name             : "Erick Baldi"
   pronouns         : "PROFESSIONAL PROFILE"  
-  bio              : "manager | engineer | geek"
+  bio              : "engineer | manager |  geek"
   location         : "Bologna, Italy"
   employer         : "Ducati Motor Holding"
-  uri              : "https://erickbaldi.altervista.org"
+  uri              : "https://erickbaldi.github.io"
   email            : "erickbaldi@yahoo.it" 
 
   # Academic websites
